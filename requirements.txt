@@ -1,0 +1,29 @@
+# ── Core UI ───────────────────────────────────────────────────────────────────
+PyQt5>=5.15.9
+
+# ── Speech Input (STT) ────────────────────────────────────────────────────────
+SpeechRecognition>=3.10.0
+pyaudio>=0.2.13                   # microphone backend for SpeechRecognition
+
+# ── Voice Output (TTS) ────────────────────────────────────────────────────────
+edge-tts>=6.1.9                   # Microsoft Neural TTS — no API key required
+pygame>=2.5.0                     # Non-blocking audio playback (TTS + Antakshari)
+
+# ── AI / LLM ──────────────────────────────────────────────────────────────────
+groq>=0.9.0
+
+# ── Language detection ────────────────────────────────────────────────────────
+langdetect>=1.0.9
+
+# ── Real-time data ────────────────────────────────────────────────────────────
+requests>=2.31.0
+
+# ── Camera (Photobooth) ───────────────────────────────────────────────────────
+opencv-python>=4.9.0
+
+# ── Web search (real-time queries) ─────────────────────────────────────────
+googlesearch-python>=1.2.3       # Google search for real-time queries
+beautifulsoup4>=4.12.0           # Extract snippets from search result pages
+
+# ── Configuration ─────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0
